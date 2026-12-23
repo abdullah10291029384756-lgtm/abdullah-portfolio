@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdullah Mustafa - Frontend Developer. I build responsive, performant web applications." />
+  <title>Abdullah Mustafa | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">AM<span>.</span></a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon-sun">☀️</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <p class="hero-greeting">👋 Hello, I'm</p>
+      <h1 class="hero-name">Abdullah Mustafa</h1>
+      <h2 class="hero-title">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">
+        I build responsive, performant, and user-friendly web applications
+        with modern technologies.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-glow"></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Abdullah Mustafa</strong>, a passionate
+            <strong>Frontend Developer</strong> with experience building
+            modern web applications. I love turning complex problems into
+            simple, beautiful, and intuitive designs.
+          </p>
+          <p>
+            I focus on writing clean, maintainable code and creating
+            experiences that users enjoy. Currently exploring
+            <strong>React</strong> and <strong>TypeScript</strong>.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>10+</h3>
+              <p>Projects</p>
+            </div>
+            <div class="stat">
+              <h3>1+</h3>
+              <p>Year Experience</p>
+            </div>
+            <div class="stat">
+              <h3>5+</h3>
+              <p>Happy Clients</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-image reveal">
+          <div class="image-frame">
+            <img src="images/Copilot_20260508_162607.png" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML5</h3>
+          <p>Semantic markup &amp; accessibility</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>ES6+, DOM, async/await</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">⚛️</div>
+          <h3>React</h3>
+          <p>Hooks, context, routing</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🔧</div>
+          <h3>Git &amp; GitHub</h3>
+          <p>Version control &amp; collaboration</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Mobile-first approach</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-image">📝</div>
+          <div class="project-info">
+            <h3>Todo App</h3>
+            <p>Task management with drag &amp; drop, localStorage, and filters.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">Code →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image">🌤️</div>
+          <div class="project-info">
+            <h3>Weather App</h3>
+            <p>Real-time weather using OpenWeatherMap API with geolocation.</p>
+            <div class="project-tags">
+              <span>API</span><span>Async</span><span>CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">Code →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image">🛒</div>
+          <div class="project-info">
+            <h3>E-commerce UI</h3>
+            <p>Modern shop interface with cart management and filters.</p>
+            <div class="project-tags">
+              <span>React</span><span>CSS</span><span>JS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">Code →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="section-subtitle reveal">
+        Have a project in mind? Let's talk!
+      </p>
+
+      <form class="contact-form reveal" id="contactForm"
+      action="https://formspree.io/f/xljnobnz"
+      method="POST">
+  <div class="form-group">
+    <input type="text" id="name" name="name" placeholder="Your Name" required />
+    <small class="error-msg" id="nameError"></small>
+  </div>
+  <div class="form-group">
+    <input type="email" id="email" name="email" placeholder="Your Email" required />
+    <small class="error-msg" id="emailError"></small>
+  </div>
+  <div class="form-group">
+    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+    <small class="error-msg" id="messageError"></small>
+  </div>
+  <button type="submit" class="btn btn-primary">Send Message</button>
+  <p class="form-success" id="formSuccess">✅ Message sent! I'll reply soon.</p>
+</form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Abdullah Mustafa. Built with ❤️ and lots of ☕</p>
+      <div class="social-links">
+             <a href="https://www.linkedin.com/in/abdullah-mostafa-8189653a6/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/abdullah10291029384756-lgtm" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://mail.google.com/mail/?view=cm&to=abdullah10291029384756@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
