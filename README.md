@@ -4,7 +4,7 @@ My personal portfolio website built with HTML, CSS, and JavaScript.
 
 ## 🔗 Live Demo
 [View Live Portfolio](https://abdullah-portfolio.abdullah10291029384756.workers.dev)
-
+![Portfolio Preview](./images/preview.png)
 ## ✨ Features
 - Responsive design (Mobile-first)
 - Dark / Light theme toggle
